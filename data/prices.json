@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "sources": {
     "engadget": {
       "title": "Engadget：2020 與 2026 記憶體價格比較",
@@ -136,6 +136,34 @@
     "auto-mssd-2026-11": {
       "title": "購買 MacBook Air，13 吋，M5 晶片，10 核心 CPU，10 核心 GPU，午夜色，16GB 記憶體，1TB 儲存裝置 - 商務 - Apple（台灣）",
       "url": "https://www.apple.com/tw_smb_101387/shop/buy-mac/macbook-air/13-%E5%90%8B-%E5%8D%88%E5%A4%9C%E8%89%B2-m5-%E6%99%B6%E7%89%87-10-%E6%A0%B8%E5%BF%83-cpu-10-%E6%A0%B8%E5%BF%83-gpu-16gb-%E8%A8%98%E6%86%B6%E9%AB%94-1tb-%E5%84%B2%E5%AD%98%E8%A3%9D%E7%BD%AE"
+    },
+    "auto-cpu-2026-12": {
+      "title": "AMD Ryzen 7 7800X3D Processor + Rosewill Frostmax 360mm ARGB AIO CPU Cooler - 2026-11-13",
+      "url": "https://slickdeals.net/f/20304378-amd-ryzen-7-7800x3d-processor-rosewill-frostmax-360mm-argb-aio-cpu-cooler-339-free-s-h"
+    },
+    "auto-gpu-2026-12": {
+      "title": "GPU price tracking 2026 — Lowest price on every graphics card from Nvidia, AMD, and Intel today",
+      "url": "https://www.tomshardware.com/pc-components/gpus/lowest-gpu-prices-tracking"
+    },
+    "auto-ram-2026-12": {
+      "title": "The lowest priced RAM in 2026 — price tracking on DDR5 and DDR4 memory of all capacities",
+      "url": "https://www.tomshardware.com/gift-guides-seasonal-sales/the-lowest-priced-ram-in-2026-price-tracking-on-ddr5-and-ddr4-memory-of-all-capacities"
+    },
+    "auto-ssd-2026-12": {
+      "title": "KingFast F16N 1TB M.2 2280 PCIe 4.0 x4 NVMe 1.4 Internal SSD, 3D NAND, up to 4,000 MB/s sequential read and 3,700 MB/s sequential write, KC8040Q0M04I2-1TB - Newegg.com",
+      "url": "https://www.newegg.com/kingfast-1tb-nvme-1-4/p/N82E16820967003"
+    },
+    "auto-chip-2026-12": {
+      "title": "MacBook Air 13 M5 晶片配備 10 核心 CPU、8 核心 GPU、16 核心神經網路引擎 16GB 記憶體 512GB SSD",
+      "url": "https://bijia.tw/p/2fd27ac9-a9ac-4821-86ac-2a3242325739"
+    },
+    "auto-umem-2026-12": {
+      "title": "中國台灣 Apple 教育優惠價 | RestockOwl",
+      "url": "https://restockowl.com/zh-hant/tw/education"
+    },
+    "auto-mssd-2026-12": {
+      "title": "Apple MacBook Air 13 M5 16GB/1TB 比價・評價・官方售價｜好價",
+      "url": "https://howjia.tw/p/199-macbook-air-13-m5-16gb-1tb"
     }
   },
   "machines": {
@@ -168,11 +196,18 @@
               "date": "2026-11",
               "value": 339,
               "note": "目前價格"
+            },
+            {
+              "date": "2026-12",
+              "value": 339,
+              "note": "本月最低售價：AMD Ryzen 7 7800X3D Processor 100-100000910WOF",
+              "source": "auto-cpu-2026-12"
             }
           ],
           "src": [
             "pangoly",
-            "camel7800"
+            "camel7800",
+            "auto-cpu-2026-12"
           ],
           "notes": [
             "7800X3D 在 2023 年才上市，所以沒有更早的資料。",
@@ -250,6 +285,12 @@
               "date": "2026-11",
               "value": 900,
               "note": "RTX 5070 美國行情，高於建議價 64%"
+            },
+            {
+              "date": "2026-12",
+              "value": 799,
+              "note": "RTX 5070 本月美國行情：NVIDIA GeForce RTX 5070",
+              "source": "auto-gpu-2026-12"
             }
           ],
           "events": [
@@ -277,7 +318,8 @@
             "tt4070",
             "tr4070",
             "tsq3",
-            "tsq4"
+            "tsq4",
+            "auto-gpu-2026-12"
           ],
           "notes": [
             "2021 年的數字是 eBay 成交均價，當時新卡幾乎買不到原價，實際成交價是建議售價的兩倍以上。",
@@ -330,6 +372,12 @@
               "date": "2026-11",
               "value": 438,
               "note": "DDR5-6000 最低價"
+            },
+            {
+              "date": "2026-12",
+              "value": 439.99,
+              "note": "DDR5-6000 本月最低價：TeamGroup / Team T-Force Delta RGB 32GB (2×16GB) DDR5-6000 CL38",
+              "source": "auto-ram-2026-12"
             }
           ],
           "events": [
@@ -349,7 +397,8 @@
             "camelDdr5",
             "toms375",
             "ramIdx",
-            "ti450"
+            "ti450",
+            "auto-ram-2026-12"
           ],
           "notes": [
             "2023 年 DRAM 庫存過剩，32GB 套條跌到不到 $50。",
@@ -387,6 +436,12 @@
               "date": "2026-11",
               "value": 128.32,
               "note": "每 TB 價格指數"
+            },
+            {
+              "date": "2026-12",
+              "value": 124.99,
+              "note": "1TB NVMe 本月最低價：KingFast F16N 1TB M.2 2280 PCIe 4.0 x4 NVMe 1.4 Internal SSD",
+              "source": "auto-ssd-2026-12"
             }
           ],
           "events": [
@@ -398,7 +453,8 @@
           "src": [
             "sdpCheap",
             "sdpHist",
-            "tiSsd"
+            "tiSsd",
+            "auto-ssd-2026-12"
           ],
           "notes": [
             "各來源追蹤的型號不同，數字只能看方向，不能逐點比較。",
@@ -473,6 +529,12 @@
               "value": 42900,
               "note": "13 吋 Air 入門款官網價：13 吋 MacBook Air，M5 晶片，10 核心 CPU、8 核心 GPU，16GB 記憶體，512GB 儲存裝置",
               "source": "auto-chip-2026-11"
+            },
+            {
+              "date": "2026-12",
+              "value": 42900,
+              "note": "13 吋 Air 入門款官網價：MacBook Air 13 M5 晶片配備 10 核心 CPU、8 核心 GPU、16 核心神經網路引擎 16GB 記憶體 512GB SSD",
+              "source": "auto-chip-2026-12"
             }
           ],
           "events": [
@@ -504,7 +566,8 @@
             "tnM5",
             "afHike",
             "tnHike",
-            "auto-chip-2026-11"
+            "auto-chip-2026-11",
+            "auto-chip-2026-12"
           ],
           "notes": [
             "M2 換新外型，入門價一口氣漲 7,000 元。",
@@ -533,12 +596,19 @@
               "value": 7000,
               "note": "Air 記憶體升一級：Apple 台灣官網 13 吋 MacBook Air M5 統一記憶體 16GB → 24GB 升級加價",
               "source": "auto-umem-2026-11"
+            },
+            {
+              "date": "2026-12",
+              "value": 7000,
+              "note": "Air 記憶體升一級：Apple 台灣 13 吋 MacBook Air M5 統一記憶體 16GB → 24GB 升級加價",
+              "source": "auto-umem-2026-12"
             }
           ],
           "src": [
             "madM5",
             "madHike",
-            "auto-umem-2026-11"
+            "auto-umem-2026-11",
+            "auto-umem-2026-12"
           ],
           "notes": [
             "記憶體和晶片封裝在一起，只能下單時選，之後無法自己加。",
@@ -571,12 +641,19 @@
               "value": 10500,
               "note": "Air 儲存空間升一級：MacBook Air 13 吋 M5 16GB 儲存空間 512GB 升級至 1TB 加價",
               "source": "auto-mssd-2026-11"
+            },
+            {
+              "date": "2026-12",
+              "value": 10500,
+              "note": "Air 儲存空間升一級：Apple 台灣官網 13 吋 MacBook Air M5 16GB 儲存空間 512GB 升級至 1TB",
+              "source": "auto-mssd-2026-12"
             }
           ],
           "src": [
             "madM5",
             "madHike",
-            "auto-mssd-2026-11"
+            "auto-mssd-2026-11",
+            "auto-mssd-2026-12"
           ],
           "notes": [
             "儲存晶片焊在主機板上，買了就不能升級。",
